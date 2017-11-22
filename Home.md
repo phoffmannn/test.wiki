@@ -3,13 +3,9 @@
 BIC Portal® ist eine moderne Plattform, um strukturierte Informationen in ihrem Unternehmen zu publizieren und nutzbar zu machen. Dazu gehören unter anderem:
 
 + Geschäftsprozesse
-
 + Organisationseinheiten und -strukturen
-
 + Qualitätsmanagementsysteme
-
 + Dokumente wie Richtlinien, Vorgabedokumente, Arbeitsanweisungen
-
 + IT-Systeme und Strukturen
 
 BIC Portal® stellt diese Informationen aktuell und zielgruppengerecht dar. Mit reichhaltigen Auswertungs- und Suchfunktionen unterstützt es alle Mitarbeiter im Unternehmen sowohl bei den täglichen Aufgaben als auch bei der beständigen Weiterentwicklung ihrer Organisation.
